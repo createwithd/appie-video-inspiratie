@@ -66,7 +66,6 @@ footer{text-align:center;color:#8a877f;font-size:14px;padding:0 24px 40px}
 <h2>Wat Appie hiervan kan gebruiken</h2>
 <ul>
 <li>Appies eigen verhaal: nieuw land, nieuw vak, eigen bedrijf met een team van 8 stukadoors.</li>
-<li>Per teamlid een korte video van 45 tot 60 seconden.</li>
 <li>Gewoon praten op de klus, zonder script. Fouten in het Nederlands zijn niet erg, dat maakt het echt.</li>
 <li>Bijtekst kort: <i>“Maak kennis met … 💙”</i> + wat hij goed kan + één zin over zijn achtergrond.</li>
 <li>Combineer met wat Appie sterk maakt: 4,9 uit 71 reviews, 4 jaar garantie, strak werk.</li>
@@ -116,7 +115,7 @@ const G2=[
  {i:21,id:"1518112113665428",n:"Ons geweldige kantoorteam",d:106,q:"Stukadoorsclub is geen Stukadoorsclub zonder ons geweldige…",w:"Kantoorteam aan de telefoon, overleggen, cadeautje als bedankje.",a:"Minder relevant: Appie heeft een klein team."},
  {i:19,id:"1555001895883835",n:"Voor en na: nieuwbouw Almere",d:8,q:"Before en After van een nieuwbouw project in Almere!",w:"8 seconden: twee mannen zetten een muur op, het stuc vult zich zichtbaar.",a:"Supersimpel: één shot op statief tijdens het opzetten van een muur. Snel te maken op elke klus."}
 ];
-function card(v){const i=String(v.i).padStart(2,'0');return `<article class="card"><video controls playsinline preload="none" poster="video/sc-${i}.jpg" src="video/sc-${i}.mp4"></video><div class="body"><div class="meta"><span class="tag">${v.d} sec</span>${v.top?'<span class="tag top">Aanrader</span>':''}</div><h3>${v.n}</h3><p class="quote">“${v.q}”</p><p class="what"><b>Wat zie je:</b> ${v.w}</p><p class="appie"><b>Idee voor Appie:</b> ${v.a}</p><a class="src" href="https://www.facebook.com/ads/library/?id=${v.id}" target="_blank" rel="noopener">Bron: Ad Library</a></div></article>`}
+function card(v){const i=String(v.i).padStart(2,'0');return `<article class="card"><video controls playsinline preload="none" poster="video/sc-${i}.jpg" src="video/sc-${i}.mp4"></video><div class="body"><div class="meta"><span class="tag">${v.d} sec</span><span class="tag">9:16</span>${v.top?'<span class="tag top">Aanrader</span>':''}</div><h3>${v.n}</h3><p class="quote">“${v.q}”</p><p class="what"><b>Wat zie je:</b> ${v.w}</p><p class="appie"><b>Idee voor Appie:</b> ${v.a}</p><a class="src" href="https://www.facebook.com/ads/library/?id=${v.id}" target="_blank" rel="noopener">Bron: Ad Library</a></div></article>`}
 document.getElementById('g1').innerHTML=G1.map(card).join('');
 document.getElementById('g2').innerHTML=G2.map(card).join('');
 document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
